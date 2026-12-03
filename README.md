@@ -38,7 +38,17 @@ Readiness score: 67% (6 of 9 checks passed)
 ...
 ```
 
-<!-- Replace with a screenshot of your own run -->
+## Real result
+
+I ran it on my own workspace, fixed what it flagged, and ran it again: **29% to 86%** in one pass.
+
+**Before**
+
+![Before](before.png)
+
+**After**
+
+![After](after.png)
 
 ## How to run it
 
